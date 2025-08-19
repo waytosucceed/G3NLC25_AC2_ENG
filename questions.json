@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which pronoun best replaces \"Tom\" in this sentence?<br> Tom loves to play soccer. ___ is very fast.",
+    "options": ["She", "He", "They"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Choose the correct pronoun for this sentence:<br> Sarah is very kind. ___ helps her friends.",
+    "options": ["He", "We", "She"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Which pronoun can replace \"My brother and I\"?<br> My brother and I love ice cream. ___ eat it every summer.",
+    "options": ["We", "He", "She"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "What is the correct pronoun in this sentence?<br> ___ are my best friend!",
+    "options": ["You", "She", "I"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Choose the correct pronoun to complete the sentence:<br> Max and Leo are brothers. ___ love playing video games.",
+    "options": ["He", "They", "We"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which pronoun fits best?<br> Lisa and I are going to the park. ___ are excited!",
+    "options": ["They", "We", "He"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Select the correct pronoun for the sentence:<br> Mark is my cousin. ___ lives in Sydney.",
+    "options": ["He", "They", "We"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "What is the correct pronoun?<br> Mom and Dad are at work. ___ are very busy.",
+    "options": ["She", "They", "We"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Fill in the blank with the right pronoun:<br> Hello, Sam! ___ are a great friend.",
+    "options": ["You", "I", "He"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which pronoun replaces \"Emma and Sophia\"?<br> Emma and Sophia are in the library. ___ are reading books.",
+    "options": ["She", "We", "They"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Choose the correct personal pronoun to complete the sentence: <br>_____ love to play soccer with my friends.",
+    "options": ["His", "I", "Hers"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which sentence uses a subject pronoun correctly?",
+    "options": ["Me like to read books.", "He enjoys drawing pictures.", "Them are playing outside."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Which is the correct object pronoun in this sentence?<br> Tom gave the book to ____.",
+    "options": ["She", "He", "Her"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "What pronoun replaces \"my teacher\"?<br> My teacher is very kind. ___ always helps me.",
+    "options": ["She", "They", "He or She"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Which pronoun fits best?<br> Mom and I baked cookies. ___ had so much fun!",
+    "options": ["They", "We", "He"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Which is the correct subject pronoun?<br> _____ went to the store to buy milk.",
+    "options": ["They", "Them", "Us"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Identify the object pronoun in this sentence:<br> She gave us a new assignment.",
+    "options": ["Us", "We", "Our"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Which is the correct subject pronoun for this sentence?<br> _____ is going to the park after school.",
+    "options": ["It", "She", "Us"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Choose the correct object pronoun to complete the sentence:<br> Jake called ____ on the phone.",
+    "options": ["They", "Us", "We"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Fill in the blank with the right pronoun:<br> My family and I love pizza. ___ eat it every Friday!",
+    "options": ["They", "We", "She"],
+    "correct": 1
+  }
+]
